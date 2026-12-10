@@ -101,7 +101,7 @@ body.page-home .hero-name em {
   font-weight: 400;
   letter-spacing: -.09em;
 }
-body.page-home .hero-stop { color: var(--future-blue); }
+body.page-home .hero-name .hero-stop { display: inline !important; }\nbody.page-home .hero-stop { color: var(--future-blue); }
 body.page-home .hero-manifesto {
   margin: 1.6rem 0 .9rem;
   color: var(--future-ink);
