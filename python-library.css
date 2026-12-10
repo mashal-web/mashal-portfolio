@@ -90,5 +90,5 @@
   .python-filter { font-size:.8rem; }
 }
 @media (prefers-reduced-motion:reduce) {
-  .python-page *, .python-page *::before, .python-page *::after { scroll-behavior:auto; transition:none; }
+  .page-python *, .page-python *::before, .page-python *::after { scroll-behavior:auto; transition:none; }
 }
