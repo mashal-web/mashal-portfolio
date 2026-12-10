@@ -67,3 +67,30 @@
 
 ## Working branch
 - `audit/production-hardening-2026-11`
+
+
+## Immersive neon transformation — 2026-12-10
+
+### Repository audit and implementation plan
+- Confirmed the default branch is `main`, repository is writable, and hosting remains static GitHub Pages.
+- Confirmed a multi-page vanilla HTML/CSS/JavaScript architecture; no React migration or build step is required.
+- Preserved the existing page content, page-specific metadata, project links, navigation, and Python Learning Library lesson markup and filtering logic.
+- Identified overlapping legacy visual layers (`monochrome.css`, `creative.css`, `future-home.css`, and `three-dimensional.css`) as the main styling-conflict risk.
+- Added a final progressive enhancement layer rather than replacing existing page structures or learning scripts.
+
+### Changes on main
+- Added `immersive.css`: shared obsidian/neon palette, spatial grid, navigation treatment, page surfaces, Python Library skin, responsive behavior, reduced-motion rules, focus visibility, scroll reveals, and 3D card interaction styling.
+- Added `immersive.js`: lazy Three.js module loading, interactive torus-knot scene, wireframe shell, orbit rings, particle field, pointer parallax, adaptive rendering resolution, visibility-aware animation, reveal observers, and card/button interactions.
+- Added a graceful fallback: the existing homepage illustration remains available if WebGL or the Three.js CDN is unavailable.
+- Integrated the new visual layer into the homepage, About, Projects, Journal, Contact, Applied Physics, and Python Learning Library pages.
+- Added the real 3D canvas to the existing homepage hero without removing its SVG fallback or existing hero content.
+- Updated browser theme-color metadata to the dark palette.
+- No existing learning lesson data, search/filter logic, project content, or deployment workflow was deleted.
+
+### Verification status
+- Repository tree and all seven integrated HTML documents were re-fetched after updates.
+- Confirmed each integrated document contains the correct relative stylesheet and script path and exactly one h1.
+- Confirmed the new stylesheet and script have balanced braces; the script includes WebGL/CDN fallback and reduced-motion handling.
+- Existing static/browser QA workflows remain in place.
+- Automated GitHub Actions QA and live browser/device testing have not yet been run for this transformation. Three.js delivery requires access to jsDelivr; without it, the existing hero illustration is retained as fallback.
+- Manual keyboard/screen-reader, mobile-device performance, Lighthouse, and live GitHub Pages checks remain outstanding.
