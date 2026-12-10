@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A free Python learning library: beginner programming, core Python, data science, machine learning and AI, with practical examples and exercises.">
+  <meta name="author" content="Mashal Khan">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f172a">
+  <meta property="og:title" content="Python Learning Library | Mashal Khan">
+  <meta property="og:description" content="Learn Python step by step, from your first program to data science and AI.">
+  <meta property="og:type" content="website">
+  <title>Python Learning Library | Mashal Khan</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="python-learning.css">
+  <link rel="icon" type="image/png" href="../assets/images/favicon-32x32.png">
+</head>
+<body class="python-library-page">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="logo"><a href="../index.html"><i class="fas fa-code"></i> Mashal Khan</a></div>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#journey">Journey</a></li>
+        <li><a href="../index.html#learning" class="active">Learning</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" type="button" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="pl-hero">
+      <div class="pl-hero-copy">
+        <p class="pl-eyebrow">LEARNING RESOURCE / PROGRAMMING</p>
+        <h1>Python Learning Library</h1>
+        <p>A structured, beginner-friendly library for learning Python from zero. Explore programming fundamentals, practise with code, then move towards data science, machine learning and artificial intelligence.</p>
+        <div class="pl-actions">
+          <a class="pl-button" href="#library">Explore lessons <i class="fas fa-arrow-down"></i></a>
+          <a class="pl-text-link" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Practise in Google Colab <i class="fas fa-external-link-alt"></i></a>
+        </div>
+        <span class="pl-note">Free learning resource · No prior programming experience required</span>
+      </div>
+      <div class="pl-mark" aria-hidden="true"><span>Py</span><small>LEARN / BUILD / REPEAT</small></div>
+    </section>
+
+    <section class="pl-container pl-roadmap" aria-labelledby="roadmap-title">
+      <p class="pl-eyebrow">A CLEAR LEARNING PATH</p>
+      <h2 id="roadmap-title">Build your foundation first.</h2>
+      <div class="pl-roadmap-grid">
+        <article><b>01</b><h3>Python basics</h3><p>Syntax, variables, data types, conditions, loops and functions.</p></article>
+        <article><b>02</b><h3>Core programming</h3><p>Collections, files, errors, modules, OOP and testing.</p></article>
+        <article><b>03</b><h3>Data science</h3><p>NumPy, Pandas, statistics and data visualisation.</p></article>
+        <article><b>04</b><h3>Machine learning</h3><p>Regression, classification, clustering and evaluation.</p></article>
+        <article><b>05</b><h3>Artificial intelligence</h3><p>Neural networks, NLP, computer vision and generative AI.</p></article>
+        <article><b>06</b><h3>Projects</h3><p>Build, test, document and share useful applications.</p></article>
+      </div>
+    </section>
+
+    <section class="pl-container pl-library" id="library">
+      <div class="pl-section-heading">
+        <div><p class="pl-eyebrow">LESSONS &amp; REFERENCE</p><h2>Explore the library.</h2><p>Search by topic or filter by subject. Open a lesson for an explanation, a code example and a practical task.</p></div>
+      </div>
+      <div class="pl-controls">
+        <label for="plSearch">Search topics</label>
+        <input id="plSearch" type="search" placeholder="Search variables, loops, Pandas, neural networks..." autocomplete="off">
+        <div class="pl-filters" role="group" aria-label="Filter lessons">
+          <button type="button" class="active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="basics" aria-pressed="false">Python basics</button>
+          <button type="button" data-filter="core" aria-pressed="false">Core Python</button>
+          <button type="button" data-filter="data" aria-pressed="false">Data science</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button type="button" data-filter="engineering" aria-pressed="false">Practical projects</button>
+        </div>
+        <p id="plCount" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="pl-grid" id="plGrid">
+        <article class="pl-card" data-category="basics" data-search="introduction python programming language install colab">
+          <small>PYTHON / 001 · START HERE</small><h3>What is Python?</h3><p>Understand programming, Python's uses and where to write your first program.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>Python is a general-purpose programming language used in automation, software, scientific computing, data analysis and AI. A program is a set of instructions a computer executes.</p><pre><code>print("Hello, Python!")</code></pre><p><b>Practise:</b> Open <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Google Colab</a>, create a notebook, type the code and run it.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="syntax print output comments">
+          <small>PYTHON / 002 · BEGINNER</small><h3>Syntax, output &amp; comments</h3><p>Write simple statements, display output and leave notes in code.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code># This is a comment
+print("Learning Python")
+print(12 + 8)</code></pre><p><code>print()</code> displays output. Text goes inside quotes. A comment starts with <code>#</code> and is ignored when Python runs the program.</p><p><b>Practise:</b> Display your name, learning goal and the result of 45 + 55.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="variables assignment values names">
+          <small>PYTHON / 003 · BEGINNER</small><h3>Variables</h3><p>Store information under names and reuse it in calculations.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>length = 12
+width = 8
+area = length * width
+print(area)</code></pre><p>A variable is a name referring to a value. The <code>=</code> operator assigns a value; it is not a mathematical equality test.</p><p><b>Practise:</b> Store a room's length and width, then calculate its area.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="data types integer int float string str boolean bool">
+          <small>PYTHON / 004 · BEGINNER</small><h3>Data types</h3><p>Understand integers, decimals, text and true/false values.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>count = 12          # int
+length = 3.5        # float
+name = "Mashal"     # str
+is_ready = True     # bool
+
+print(type(length))</code></pre><p>Common built-in types include <code>int</code>, <code>float</code>, <code>str</code> and <code>bool</code>. Use <code>type()</code> to inspect a value.</p><p><b>Practise:</b> Create one variable of each type and print its type.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="operators arithmetic comparison logical exponent modulus">
+          <small>PYTHON / 005 · BEGINNER</small><h3>Operators</h3><p>Calculate, compare values and combine logical conditions.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>a = 10
+b = 3
+print(a + b)   # 13
+print(a / b)   # division
+print(a // b)  # floor division
+print(a % b)   # remainder
+print(a ** b)  # power
+print(a > b)   # True</code></pre><p>Arithmetic operators include <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>//</code>, <code>%</code> and <code>**</code>. Comparisons return Boolean values.</p><p><b>Practise:</b> Calculate a circle's area using <code>3.14159 * radius ** 2</code>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="input user input casting conversion int float">
+          <small>PYTHON / 006 · BEGINNER</small><h3>User input &amp; conversion</h3><p>Ask users for information and convert text to numbers.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>name = input("Your name: ")
+length = float(input("Length: "))
+width = float(input("Width: "))
+print("Hello,", name)
+print("Area:", length * width)</code></pre><p><code>input()</code> returns text. Use <code>int()</code> or <code>float()</code> to convert suitable input before arithmetic.</p><p><b>Practise:</b> Build a rectangle-area calculator that asks for both dimensions.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="if elif else conditions decision">
+          <small>PYTHON / 007 · BEGINNER</small><h3>Conditions</h3><p>Make decisions with if, elif and else.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>score = 72
+
+if score >= 80:
+    print("High")
+elif score >= 50:
+    print("Pass")
+else:
+    print("Try again")</code></pre><p>Python checks conditions from top to bottom. Indentation defines each code block.</p><p><b>Practise:</b> Ask for a number and report whether it is positive, negative or zero.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="loops for while range iteration repetition">
+          <small>PYTHON / 008 · BEGINNER</small><h3>Loops</h3><p>Repeat instructions using for and while loops.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>for number in range(1, 6):
+    print(number)
+
+count = 3
+while count > 0:
+    print(count)
+    count -= 1</code></pre><p>A <code>for</code> loop iterates over a sequence. A <code>while</code> loop continues while its condition is true. Ensure it can eventually stop.</p><p><b>Practise:</b> Print a number's multiplication table from 1 to 10.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="basics" data-search="functions def parameters arguments return">
+          <small>PYTHON / 009 · BEGINNER</small><h3>Functions</h3><p>Organise reusable instructions with parameters and return values.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>def rectangle_area(length, width):
+    return length * width
+
+print(rectangle_area(12, 8))</code></pre><p><code>def</code> creates a function. Parameters receive values; <code>return</code> sends a result back.</p><p><b>Practise:</b> Write a function that converts metres to millimetres.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="core" data-search="lists tuples sets dictionaries collections">
+          <small>PYTHON / 010 · CORE</small><h3>Lists, tuples, sets &amp; dictionaries</h3><p>Choose the right structure for groups of values.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>materials = ["cement", "sand", "aggregate"]
+dimensions = (12, 8)
+grades = {20, 25, 30}
+student = {"name": "Sam", "marks": 85}
+
+print(materials[0])
+print(student["marks"])</code></pre><p>Lists are ordered and mutable; tuples are ordered and immutable; sets store unique elements; dictionaries map keys to values.</p><p><b>Practise:</b> Store three subjects in a list and print each with a loop.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="core" data-search="strings indexing slicing formatting f strings">
+          <small>PYTHON / 011 · CORE</small><h3>Strings &amp; formatting</h3><p>Work with text, indexing, slicing and formatted output.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>language = "Python"
+print(language.upper())
+print(language[0])
+print(language[0:3])
+
+score = 85.5
+print(f"Score: {score:.1f}")</code></pre><p>Strings are sequences of characters. Indexing starts at zero. F-strings insert values into text.</p><p><b>Practise:</b> Format a calculation result to two decimal places.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="core" data-search="files read write errors exceptions try except debugging">
+          <small>PYTHON / 012 · CORE</small><h3>Files &amp; error handling</h3><p>Read and write files and handle common runtime errors.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>try:
+    value = float(input("Enter a number: "))
+    print(100 / value)
+except ValueError:
+    print("Enter a valid number.")
+except ZeroDivisionError:
+    print("Cannot divide by zero.")</code></pre><p>Exceptions report errors during execution. Handle expected errors with specific <code>except</code> blocks. Use <code>with open(...)</code> when working with files.</p><p><b>Practise:</b> Stop a calculator from crashing when the user enters invalid text.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="core" data-search="modules packages import pip libraries virtual environment">
+          <small>PYTHON / 013 · CORE</small><h3>Modules, packages &amp; pip</h3><p>Reuse Python's standard library and install external libraries.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>import math
+
+radius = 4
+area = math.pi * radius ** 2
+print(area)</code></pre><p>A module is a Python file that can be imported. Packages organise modules. <code>pip</code> installs third-party packages; use a virtual environment to isolate project dependencies.</p><p><b>Reference:</b> <a href="https://docs.python.org/3/tutorial/modules.html" target="_blank" rel="noopener">Official modules tutorial</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="core" data-search="object oriented programming classes objects methods attributes inheritance">
+          <small>PYTHON / 014 · CORE</small><h3>Object-oriented programming</h3><p>Understand classes, objects, attributes and methods.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>class Circle:
+    def __init__(self, radius):
+        self.radius = radius
+
+    def area(self):
+        return 3.14159 * self.radius ** 2
+
+shape = Circle(4)
+print(shape.area())</code></pre><p>A class defines a structure; an object is an instance. <code>__init__</code> initialises it, and <code>self</code> refers to that instance.</p><p><b>Practise:</b> Create a class for a rectangle with an area method.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="core" data-search="testing debugging algorithms pytest assertions">
+          <small>PYTHON / 015 · CORE</small><h3>Testing &amp; debugging</h3><p>Trace code, test expected behaviour and find mistakes systematically.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>def add(a, b):
+    return a + b
+
+assert add(2, 3) == 5
+assert add(-2, 2) == 0</code></pre><p>Test normal cases, edge cases and invalid inputs. Later, explore automated testing with <code>pytest</code>.</p><p><b>Practise:</b> Write tests for your rectangle-area function.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="data" data-search="numpy arrays vectors matrices numerical computing">
+          <small>DATA SCIENCE / 001</small><h3>NumPy</h3><p>Work with numerical arrays, vectors, matrices and calculations.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>import numpy as np
+
+loads = np.array([12, 18, 20, 15])
+print(loads.mean())
+print(loads.max())</code></pre><p>NumPy provides efficient multidimensional arrays and mathematical functions. It is a foundation of Python scientific computing.</p><p><a href="https://numpy.org/learn/" target="_blank" rel="noopener">NumPy learning resources</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="data" data-search="pandas dataframe series csv excel data cleaning">
+          <small>DATA SCIENCE / 002</small><h3>Pandas</h3><p>Load, clean, filter, group and analyse tabular data.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>import pandas as pd
+
+data = {
+    "material": ["A", "B", "C"],
+    "strength_mpa": [25.2, 28.4, 31.1]
+}
+df = pd.DataFrame(data)
+print(df.describe())</code></pre><p>Pandas uses Series and DataFrame objects. It is useful for CSV files, spreadsheets, missing values and exploratory analysis.</p><p><a href="https://pandas.pydata.org/docs/getting_started/" target="_blank" rel="noopener">Pandas getting started</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="data" data-search="matplotlib seaborn visualisation plots charts">
+          <small>DATA SCIENCE / 003</small><h3>Data visualisation</h3><p>Communicate patterns with charts and statistical graphics.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>import matplotlib.pyplot as plt
+
+strength = [22, 25, 27, 30, 32]
+plt.plot(strength, marker="o")
+plt.xlabel("Sample")
+plt.ylabel("Strength (MPa)")
+plt.show()</code></pre><p>Matplotlib offers plotting control. Seaborn provides statistical visualisation built on Matplotlib. Label axes and units clearly.</p><p><a href="https://matplotlib.org/stable/tutorials/" target="_blank" rel="noopener">Matplotlib tutorials</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="data" data-search="statistics probability scipy correlation mean median variance">
+          <small>DATA SCIENCE / 004</small><h3>Statistics &amp; scientific computing</h3><p>Learn averages, variability, probability, correlation and numerical methods.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>Study mean, median, variance, standard deviation, probability, sampling and correlation. Remember: correlation alone does not prove causation. SciPy adds tools for optimisation, integration and statistics.</p><p><a href="https://docs.scipy.org/doc/scipy/tutorial/" target="_blank" rel="noopener">SciPy tutorials</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="ai" data-search="scikit learn machine learning regression classification clustering">
+          <small>MACHINE LEARNING / 001</small><h3>Scikit-learn</h3><p>Build traditional machine-learning models and evaluate predictions.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><pre><code>from sklearn.linear_model import LinearRegression
+
+model = LinearRegression()
+model.fit([[1], [2], [3]], [2, 4, 6])
+print(model.predict([[4]]))</code></pre><p>Start with labelled data, separate training and test sets, fit a model and evaluate it on unseen data. This tiny example teaches the API; it is not a validated predictive model.</p><p><a href="https://scikit-learn.org/stable/getting_started.html" target="_blank" rel="noopener">Scikit-learn guide</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="ai" data-search="xgboost lightgbm catboost gradient boosting trees">
+          <small>MACHINE LEARNING / 002</small><h3>Gradient boosting</h3><p>Explore XGBoost, LightGBM and CatBoost for structured data.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>These libraries implement gradient-boosted decision trees. Learn decision trees and evaluation with Scikit-learn first, then compare boosting methods.</p><p><a href="https://xgboost.readthedocs.io/" target="_blank" rel="noopener">XGBoost</a> · <a href="https://lightgbm.readthedocs.io/" target="_blank" rel="noopener">LightGBM</a> · <a href="https://catboost.ai/docs/" target="_blank" rel="noopener">CatBoost</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="ai" data-search="pytorch tensorflow keras deep learning neural networks">
+          <small>ARTIFICIAL INTELLIGENCE / 001</small><h3>Deep learning frameworks</h3><p>Understand tensors, neural networks and training workflows.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>Deep learning uses multi-layer neural networks to learn patterns. Learn Python functions, arrays, linear algebra, derivatives and model evaluation first. PyTorch and TensorFlow are separate frameworks; choose one to begin.</p><p><a href="https://pytorch.org/tutorials/" target="_blank" rel="noopener">PyTorch</a> · <a href="https://www.tensorflow.org/tutorials" target="_blank" rel="noopener">TensorFlow</a> · <a href="https://keras.io/getting_started/" target="_blank" rel="noopener">Keras</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="ai" data-search="natural language processing nlp transformers hugging face embeddings">
+          <small>ARTIFICIAL INTELLIGENCE / 002</small><h3>Natural language processing</h3><p>Process text and explore tokenisation, embeddings and transformers.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>NLP is the area of AI concerned with human language. Begin with text cleaning and tokenisation, then learn embeddings, attention and transformer models.</p><p><a href="https://huggingface.co/learn" target="_blank" rel="noopener">Hugging Face courses</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="ai" data-search="computer vision opencv image processing object detection">
+          <small>ARTIFICIAL INTELLIGENCE / 003</small><h3>Computer vision</h3><p>Work with images, video and image-processing concepts.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>OpenCV supports image and video processing. Start with pixels, colour spaces, resizing, filtering and image annotation before exploring detection models.</p><p><a href="https://docs.opencv.org/" target="_blank" rel="noopener">OpenCV documentation</a>.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="ai" data-search="generative ai large language models llm prompts retrieval">
+          <small>ARTIFICIAL INTELLIGENCE / 004</small><h3>Generative AI &amp; language models</h3><p>Understand LLMs, tokens, prompts, embeddings and retrieval.</p>
+          <details><summary>Open lesson</summary><div class="pl-detail"><p>Generative AI creates text, images, audio or other outputs. Learn model limitations, privacy, security, evaluation and retrieval-augmented generation. API access may require an account and can involve usage costs.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="engineering" data-search="projects calculator unit conversion area volume engineering python">
+          <small>PRACTICAL PROJECT / 001</small><h3>Build a calculator</h3><p>Apply Python to unit conversions, geometry and simple calculations.</p>
+          <details><summary>Open project</summary><div class="pl-detail"><pre><code>length = 12.0
+width = 8.0
+thickness = 0.15
+
+volume = length * width * thickness
+print(f"Volume: {volume:.3f} m³")</code></pre><p>Use clear variable names and explicit units. Add input validation and tests. Real engineering decisions require verified assumptions, relevant standards and qualified review.</p><p><b>Challenge:</b> Add a menu for area, volume and unit conversion.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="engineering" data-search="data analysis concrete materials test pandas visualisation project">
+          <small>PRACTICAL PROJECT / 002</small><h3>Analyse a dataset</h3><p>Clean sample data, calculate summaries and create useful plots.</p>
+          <details><summary>Open project</summary><div class="pl-detail"><p>Use Pandas to inspect test records, identify missing values, group observations and calculate descriptive statistics. Plot trends and state sample sizes, units, test methods and limitations.</p><p><b>Challenge:</b> Create a short data report with two plots and a written interpretation.</p></div></details>
+        </article>
+        <article class="pl-card" data-category="engineering" data-search="machine learning prediction concrete strength regression project">
+          <small>PRACTICAL PROJECT / 003</small><h3>Explore predictive modelling</h3><p>Learn how machine learning can analyse material or other real-world datasets.</p>
+          <details><summary>Open project</summary><div class="pl-detail"><p>After statistics and Scikit-learn, prepare a dataset, prevent data leakage, split training and test data, establish a baseline and evaluate prediction errors. A model is not a substitute for standards, testing or engineering judgement.</p><p><b>Challenge:</b> Compare a baseline with a regression model and explain its limitations.</p></div></details>
+        </article>
+      </div>
+      <div id="plEmpty" class="pl-empty" hidden><h3>No topics found</h3><p>Try another search term or select a different category.</p></div>
+    </section>
+
+    <section class="pl-container pl-resources">
+      <div><p class="pl-eyebrow">TRUSTED REFERENCES</p><h2>Official documentation.</h2><p>Use official sources for complete explanations, updated APIs and detailed examples.</p></div>
+      <div class="pl-resource-list">
+        <a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener"><b>Python documentation</b><span>Language fundamentals ↗</span></a>
+        <a href="https://numpy.org/learn/" target="_blank" rel="noopener"><b>NumPy</b><span>Numerical computing ↗</span></a>
+        <a href="https://pandas.pydata.org/docs/getting_started/" target="_blank" rel="noopener"><b>Pandas</b><span>Data analysis ↗</span></a>
+        <a href="https://scikit-learn.org/stable/user_guide.html" target="_blank" rel="noopener"><b>Scikit-learn</b><span>Machine learning ↗</span></a>
+        <a href="https://pytorch.org/tutorials/" target="_blank" rel="noopener"><b>PyTorch</b><span>Deep learning ↗</span></a>
+        <a href="https://colab.research.google.com/" target="_blank" rel="noopener"><b>Google Colab</b><span>Run Python in a browser ↗</span></a>
+      </div>
+    </section>
+    <section class="pl-footer-note"><p>Learn one concept at a time. Type the examples yourself, predict the output, test your code and build projects that solve real problems.</p><a href="../index.html#learning">← Back to Learning</a></section>
+  </main>
+  <button id="backToTop" title="Back to Top" aria-label="Scroll back to top"><i class="fas fa-arrow-up"></i></button>
+  <footer class="footer"><p>&copy; <span id="currentYear">2026</span> Mashal Khan.</p></footer>
+  <script src="../script.js"></script>
+  <script src="python-learning.js"></script>
+</body>
+</html>
