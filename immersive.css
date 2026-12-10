@@ -87,6 +87,7 @@ body.page-home .hero-index,body.page-home .future-scene-label strong{color:#d3e8
 body.page-home .future-scene{isolation:isolate;perspective:1100px}
 body.page-home .future-scene-grid{opacity:.3!important}
 .immersive-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:3;display:block;pointer-events:none}
+.immersive-canvas[hidden]{display:none}
 body.page-home .future-scene-inner{position:relative}
 body.page-home .future-scene-inner>svg{transition:opacity .5s ease}
 body.page-home .future-scene.has-webgl .future-scene-inner>svg{opacity:.14}
