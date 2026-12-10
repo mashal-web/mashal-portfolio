@@ -317,3 +317,18 @@ body.python-library-page .pl-footer-note a{color:#f5f2eb}
  body.python-library-page .pl-container{width:92%}
  body.python-library-page .nav-links{max-height:calc(100dvh - 66px);overflow:auto}
 }
+
+/* Python library footer and small-screen polish */
+body.python-library-page .footer{padding:1.5rem 7%;border-top:1px solid var(--line);background:var(--paper);color:var(--muted);text-align:center}
+body.python-library-page #backToTop{background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+body.python-library-page .pl-resources{border-top:1px solid var(--line)}
+body.python-library-page .pl-resource-list a{padding:1rem 0;color:var(--ink)}
+body.python-library-page .pl-resource-list a span{color:var(--muted)}
+body.python-library-page .pl-roadmap-grid p,body.python-library-page .pl-section-heading p:not(.pl-eyebrow){color:var(--muted)}
+@media(max-width:680px){
+ body.python-library-page .nav-links{width:100%;padding:1rem 22px;background:var(--paper)}
+ body.python-library-page .nav-links a{padding:.75rem 0}
+ body.python-library-page .pl-grid{grid-template-columns:1fr}
+ body.python-library-page .pl-roadmap-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:420px){body.python-library-page .pl-roadmap-grid{grid-template-columns:1fr}}
