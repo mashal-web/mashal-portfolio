@@ -45,9 +45,11 @@
                 </a>
             </div>
             <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
                 <li><a href="journal.html">Journal</a></li>
+                <li><a href="learning/python-library.html">Python Library</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-controls="primary-navigation" aria-expanded="false">
@@ -66,14 +68,36 @@
             <p class="intro-description">A documented collection of coursework, technical studies, drawings, and engineering projects.</p>
         </div>
     </section>
-    <section class="portfolio-section">
+    <section class="portfolio-section project-archive">
         <div class="container">
-            <div class="empty-state empty-state-large">
-                <span class="empty-index">PROJECT ARCHIVE / IN PROGRESS</span>
-                <h2>Work will appear here when it is ready to be shared.</h2>
-                <p>This archive is being prepared for genuine Civil Engineering work. It will include relevant context, methods, tools, drawings or calculations where appropriate, and a clear explanation of what was completed. No placeholder projects or invented achievements are listed.</p>
-                <a href="journal.html" class="text-link">Visit the learning journal <span aria-hidden="true">→</span></a>
+            <div class="archive-intro">
+                <div><p class="eyebrow">SELECTED BUILDS / 2026</p><h2 class="section-title">A mix of learning and making.</h2></div>
+                <p>These are real, ongoing pieces of work. Their status is stated plainly; unfinished work is not presented as a finished product.</p>
             </div>
+            <div class="archive-grid">
+                <article class="archive-card">
+                    <div class="archive-card-top"><span>01 / ANDROID · PRODUCTIVITY</span><span class="status-tag">IN DEVELOPMENT</span></div>
+                    <div class="archive-art archive-art-daybook" aria-hidden="true"><div class="archive-phone"><i></i><b>DAYBOOK</b><span></span><span></span><span></span></div></div>
+                    <h3>Daybook</h3>
+                    <p>A personal planning and productivity app. The current direction is a native Android rebuild using Kotlin and Jetpack Compose.</p>
+                    <a href="https://github.com/mashal-web/daybook" target="_blank" rel="noopener noreferrer" class="text-link">View repository <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="archive-card">
+                    <div class="archive-card-top"><span>02 / EDUCATION · PYTHON</span><span class="status-tag">GROWING RESOURCE</span></div>
+                    <div class="archive-art archive-art-python" aria-hidden="true"><strong>Py<span>.</span></strong><small>LEARN / PRACTISE / BUILD</small></div>
+                    <h3>Python Learning Library</h3>
+                    <p>A browser-based learning resource with beginner lessons, code examples, exercises and a pathway towards data science and AI.</p>
+                    <a href="learning/python-library.html" class="text-link">Open the library <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="archive-card">
+                    <div class="archive-card-top"><span>03 / PYTHON · ENGINEERING</span><span class="status-tag">FOUNDATION PHASE</span></div>
+                    <div class="archive-art archive-art-code" aria-hidden="true"><pre>01  def calculate():<br>02      result = ...<br>03      return result</pre></div>
+                    <h3>Engineering Calculation Toolkit</h3>
+                    <p>A Python learning project for foundational engineering calculations, unit conversions and tested command-line tools.</p>
+                    <a href="https://github.com/mashal-web/Repository_01" target="_blank" rel="noopener noreferrer" class="text-link">View repository <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+            <p class="archive-footnote">Project descriptions reflect their current scope, not professional certification or production readiness.</p>
         </div>
     </section>
 </main>
