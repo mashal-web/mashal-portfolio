@@ -41,7 +41,7 @@ class AuditParser(HTMLParser):
     def handle_data(self, data):
         if self.in_title: self.title_text += data
 
-html_files = sorted(ROOT.glob("*.html"))
+html_files = sorted(ROOT.rglob("*.html"))
 for file in html_files:
     parser = AuditParser(file)
     try:
@@ -62,17 +62,17 @@ for file in html_files:
     if re.search(r'\sstyle\s*=|<style\b|\son[a-z]+\s*=', file.read_text(encoding="utf-8"), re.I):
         errors.append(f"{file}: inline style/block/handler found")
 
-for css in ROOT.glob("*.css"):
+for css in ROOT.rglob("*.css"):
     content = css.read_text(encoding="utf-8")
     if content.count("{") != content.count("}"): errors.append(f"{css}: unbalanced braces")
     if "400;500;600;700" in content: errors.append(f"{css}: malformed font import residue")
     if "@import url('https://fonts." in content or '@import url("https://fonts.' in content:
         errors.append(f"{css}: external font import remains")
 
-if Path("script.js").exists():
-    import subprocess
-    result = subprocess.run(["node", "--check", "script.js"], capture_output=True, text=True)
-    if result.returncode: errors.append("script.js syntax error: " + result.stderr.strip())
+import subprocess
+for js in sorted(ROOT.rglob("*.js")):
+    result = subprocess.run(["node", "--check", str(js)], capture_output=True, text=True)
+    if result.returncode: errors.append(f"{js}: JavaScript syntax error: " + result.stderr.strip())
 
 try:
     ET.parse("sitemap.xml")
