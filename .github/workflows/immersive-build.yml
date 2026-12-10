@@ -1,0 +1,33 @@
+name: Immersive app build
+on:
+  push:
+    branches: [rebuild/immersive-3d]
+    paths:
+      - 'package.json'
+      - 'next-app/**'
+      - '.github/workflows/immersive-build.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: immersive-build-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm install
+      - name: Type-check and production build
+        run: npm run build
+      - name: Verify Pages base path and output
+        run: |
+          test -s dist/index.html
+          grep -q '/mashal-portfolio/' dist/index.html
+          test -d dist/assets
