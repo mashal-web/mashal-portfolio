@@ -377,3 +377,151 @@ body.page-home .hero-bottomline { animation: futureFadeIn .8s both; }
   }
   .future-scene-inner { transform: none !important; transition: none !important; }
 }
+
+
+/* Dimensional layer — CSS 3D architecture, no WebGL dependency. */
+.future-3d-model {
+  position: absolute;
+  z-index: 3;
+  top: 23%;
+  right: 12%;
+  width: 190px;
+  height: 250px;
+  perspective: 850px;
+  pointer-events: none;
+  transform: translate3d(calc(var(--pointer-x) * -7px), calc(var(--pointer-y) * -8px), 45px);
+  transition: transform .3s ease-out;
+}
+.future-3d-model:before {
+  content: "";
+  position: absolute;
+  left: 12%;
+  right: 4%;
+  bottom: 4%;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(48,79,97,.17);
+  filter: blur(13px);
+  transform: rotateX(68deg);
+}
+.future-building {
+  position: absolute;
+  inset: 8px 20px 20px 25px;
+  transform-style: preserve-3d;
+  transform: rotateX(-25deg) rotateY(-34deg) rotateZ(0deg);
+  animation: buildingDrift 9s ease-in-out infinite;
+}
+.building-level {
+  position: absolute;
+  left: 24px;
+  width: 112px;
+  height: 54px;
+  transform-style: preserve-3d;
+  border: 1px solid rgba(68,111,135,.34);
+  background: linear-gradient(145deg, rgba(226,239,245,.92), rgba(139,174,191,.76));
+  box-shadow: inset 0 0 22px rgba(255,255,255,.42), 12px 14px 24px rgba(35,68,87,.09);
+}
+.building-level:before,
+.building-level:after {
+  content: "";
+  position: absolute;
+  display: block;
+  border: 1px solid rgba(68,111,135,.3);
+}
+.building-level:before {
+  width: 34px;
+  height: 100%;
+  right: -35px;
+  top: 16px;
+  transform: skewY(-39deg);
+  transform-origin: left top;
+  background: linear-gradient(180deg, rgba(108,148,168,.78), rgba(67,105,126,.72));
+}
+.building-level:after {
+  width: 100%;
+  height: 31px;
+  left: 16px;
+  top: -32px;
+  transform: skewX(-51deg);
+  transform-origin: left bottom;
+  background: linear-gradient(120deg, rgba(250,253,255,.96), rgba(177,204,216,.88));
+}
+.building-level.level-one { top: 144px; }
+.building-level.level-two { top: 86px; left: 34px; width: 94px; height: 54px; }
+.building-level.level-three { top: 28px; left: 45px; width: 76px; height: 54px; }
+.building-level.level-three:before { width: 25px; right: -26px; }
+.building-level.level-three:after { height: 25px; left: 12px; top: -26px; }
+.building-core {
+  position: absolute;
+  top: 18px;
+  left: 76px;
+  width: 2px;
+  height: 194px;
+  background: linear-gradient(transparent, rgba(65,127,155,.7), transparent);
+  transform: translateZ(3px);
+}
+.building-gridline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 24%;
+  width: 1px;
+  background: rgba(255,255,255,.62);
+  box-shadow: 28px 0 rgba(255,255,255,.3), 56px 0 rgba(255,255,255,.25);
+}
+.future-3d-tag {
+  position: absolute;
+  right: -10px;
+  bottom: 26px;
+  padding: 7px 9px;
+  border: 1px solid rgba(71,127,155,.22);
+  background: rgba(250,252,253,.88);
+  color: #557487;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: .14em;
+  box-shadow: 0 8px 20px rgba(30,55,70,.08);
+}
+@keyframes buildingDrift {
+  0%,100% { transform: rotateX(-25deg) rotateY(-34deg) translateY(0); }
+  50% { transform: rotateX(-22deg) rotateY(-29deg) translateY(-8px); }
+}
+
+/* Project mockups gain perspective and layered depth on hover. */
+body.page-home .work-visual {
+  perspective: 900px;
+  transform-style: preserve-3d;
+}
+body.page-home .daybook-window,
+body.page-home .python-sheet,
+body.page-home .blueprint {
+  transform-style: preserve-3d;
+  transition: transform .55s cubic-bezier(.2,.7,.2,1), box-shadow .55s ease;
+}
+body.page-home .work-card:hover .daybook-window {
+  transform: rotateY(-9deg) rotateX(5deg) translateZ(18px);
+  box-shadow: 22px 30px 48px rgba(0,0,0,.24);
+}
+body.page-home .work-card:hover .python-sheet {
+  transform: rotateY(10deg) rotateX(5deg) translateZ(18px);
+  box-shadow: 18px 26px 42px rgba(30,55,70,.16);
+}
+body.page-home .work-card:hover .blueprint {
+  transform: rotateY(-8deg) rotateX(6deg) translateZ(18px);
+}
+body.page-home .work-card { transform-style: preserve-3d; }
+@media (max-width: 760px) {
+  .future-3d-model { top: 22%; right: 8%; width: 145px; height: 205px; opacity: .88; }
+  .building-level { transform: scale(.8); transform-origin: left top; }
+  .future-3d-tag { right: -17px; bottom: 17px; font-size: 7px; }
+  body.page-home .work-card:hover .daybook-window,
+  body.page-home .work-card:hover .python-sheet,
+  body.page-home .work-card:hover .blueprint { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .future-building { animation: none !important; }
+  .future-3d-model { transform: none !important; transition: none !important; }
+  body.page-home .daybook-window,
+  body.page-home .python-sheet,
+  body.page-home .blueprint { transition: none !important; }
+}
