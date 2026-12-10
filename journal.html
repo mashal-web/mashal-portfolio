@@ -45,9 +45,11 @@
                 </a>
             </div>
             <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
-                <li><a href="journal.html" class="active">Journal</a></li>
+                <li><a href="journal.html" class="active" aria-current="page">Journal</a></li>
+                <li><a href="learning/python-library.html">Python Library</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-controls="primary-navigation" aria-expanded="false">
@@ -78,14 +80,16 @@
             </article>
         </div>
     </section>
-    <section class="portfolio-section">
+    <section class="portfolio-section journal-resources">
         <div class="container">
-            <div class="empty-state">
-                <span class="empty-index">FIELD NOTES</span>
-                <h2>Useful notes, not filler.</h2>
-                <p>Further entries will be added as topics are studied and the material can be explained accurately. The journal documents concepts, calculations, design decisions, and lessons learned rather than placeholder articles.</p>
-                <a href="projects.html" class="text-link">View the project archive <span aria-hidden="true">→</span></a>
+            <p class="eyebrow">LEARNING COLLECTION / 02</p>
+            <h2 class="section-title">Study material &amp; working notes.</h2>
+            <div class="journal-resource-grid">
+                <a class="journal-resource" href="applied-physics-emf.html"><span>COURSE NOTES / PHYSICS</span><h3>Applied Physics &amp; Electromechanical Fundamentals</h3><p>Core concepts, circuit analysis, electromagnetic principles and course references.</p><b>Read the notes ↗</b></a>
+                <a class="journal-resource" href="learning/python-library.html"><span>LEARNING RESOURCE / PROGRAMMING</span><h3>Python Learning Library</h3><p>Step-by-step programming lessons, examples, exercises and official references.</p><b>Explore the library ↗</b></a>
+                <a class="journal-resource" href="projects.html"><span>BUILD LOG / PROJECTS</span><h3>Projects and experiments</h3><p>Follow the work as software, study tools and engineering exercises develop.</p><b>View current work ↗</b></a>
             </div>
+            <p class="journal-disclaimer">Notes are educational references. Always check course instructions, current documentation and applicable engineering standards before relying on technical material.</p>
         </div>
     </section>
 </main>
