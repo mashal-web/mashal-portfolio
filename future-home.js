@@ -38,11 +38,15 @@
       const y = ((event.clientY - bounds.top) / bounds.height - 0.5) * 2;
       scene.style.setProperty("--pointer-x", x.toFixed(3));
       scene.style.setProperty("--pointer-y", y.toFixed(3));
+      scene.style.setProperty("--scene-tilt-x", (x * 9).toFixed(2) + "deg");
+      scene.style.setProperty("--scene-tilt-y", (y * -7).toFixed(2) + "deg");
     }, { passive: true });
 
     scene.addEventListener("pointerleave", () => {
       scene.style.setProperty("--pointer-x", "0");
       scene.style.setProperty("--pointer-y", "0");
+      scene.style.setProperty("--scene-tilt-x", "0deg");
+      scene.style.setProperty("--scene-tilt-y", "0deg");
     }, { passive: true });
   }
 })();
