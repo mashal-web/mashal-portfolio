@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="future-home.css">
   <link rel="stylesheet" href="three-dimensional.css">
   <link rel="stylesheet" href="immersive.css">
+  <link rel="stylesheet" href="universe-scene.css">
 </head>
 <body class="page-home">
   <progress class="scroll-progress" value="0" max="100" aria-hidden="true"></progress>
@@ -61,72 +62,18 @@
           <div class="future-status"><span class="future-status-dot" aria-hidden="true"></span><span>STATUS: ALWAYS LEARNING</span><span aria-hidden="true">·</span><span>VERSION 01.26</span></div>
         </div>
 
-        <div class="future-scene" aria-label="Animated abstract orbital technology illustration">
-          <canvas class="immersive-canvas" aria-hidden="true" hidden></canvas>
-          <div class="future-scene-grid" aria-hidden="true"></div>
-          <div class="future-scene-inner">
-            <div class="future-environment" aria-hidden="true">
-              <div class="environment-horizon"></div>
-              <div class="environment-floor"></div>
-              <div class="environment-platform platform-back"></div>
-              <div class="environment-platform platform-front"></div>
-              <div class="environment-column column-left"></div>
-              <div class="environment-column column-right"></div>
-              <div class="environment-cube cube-one"></div>
-              <div class="environment-cube cube-two"></div>
-              <span class="environment-axis axis-x"></span>
-              <span class="environment-axis axis-y"></span>
-            </div>
-            <svg class="future-orbit-svg" viewBox="0 0 600 600" role="img" aria-labelledby="orbit-title orbit-desc">
-              <title id="orbit-title">An abstract model of connected ideas</title>
-              <desc id="orbit-desc">A metallic blue central sphere surrounded by animated orbital rings, nodes and technical guide lines.</desc>
-              <defs>
-                <radialGradient id="future-core-gradient" cx="34%" cy="27%" r="75%">
-                  <stop offset="0%" stop-color="#c5e0e9"/>
-                  <stop offset="42%" stop-color="#7099ad"/>
-                  <stop offset="100%" stop-color="#294b60"/>
-                </radialGradient>
-              </defs>
-              <circle class="future-orbit-ring ring-outer" cx="300" cy="300" r="246"/>
-              <circle class="future-orbit-ring ring-dashed future-orbit-rotate" cx="300" cy="300" r="218"/>
-              <ellipse class="future-orbit-ring ring-tilted future-orbit-reverse" cx="300" cy="300" rx="246" ry="112" transform="rotate(-34 300 300)"/>
-              <ellipse class="future-orbit-ring future-orbit-rotate" cx="300" cy="300" rx="112" ry="244" transform="rotate(42 300 300)"/>
-              <path class="future-orbit-line" d="M300 22V578M22 300H578M104 104L496 496M496 104L104 496"/>
-              <path class="future-orbit-line" d="M300 54L300 546M54 300L546 300" stroke-dasharray="2 8"/>
-              <g class="future-core-breathe">
-                <circle class="future-core-shadow" cx="300" cy="316" r="105"/>
-                <circle class="future-core-sphere" cx="300" cy="300" r="94"/>
-                <ellipse class="future-core-highlight" cx="278" cy="267" rx="48" ry="25" transform="rotate(-28 278 267)"/>
-                <ellipse class="future-core-latitude" cx="300" cy="300" rx="91" ry="35"/>
-                <ellipse class="future-core-latitude" cx="300" cy="300" rx="91" ry="63"/>
-                <path class="future-core-meridian" d="M300 206C246 249 246 351 300 394M300 206C354 249 354 351 300 394"/>
-                <path class="future-core-meridian" d="M300 206C278 251 278 349 300 394M300 206C322 251 322 349 300 394"/>
-              </g>
-              <g class="future-orbit-rotate">
-                <circle class="future-orbit-node node-accent" cx="300" cy="54" r="7"/>
-                <circle class="future-orbit-node" cx="518" cy="300" r="6"/>
-                <circle class="future-orbit-node" cx="82" cy="300" r="5"/>
-              </g>
-              <g class="future-orbit-reverse">
-                <circle class="future-orbit-node node-accent" cx="472" cy="178" r="6"/>
-                <circle class="future-orbit-node" cx="128" cy="422" r="5"/>
-              </g>
-            </svg>
-            <div class="future-3d-model" aria-hidden="true">
-              <div class="future-building">
-                <div class="building-level level-one"><i class="building-gridline"></i></div>
-                <div class="building-level level-two"><i class="building-gridline"></i></div>
-                <div class="building-level level-three"><i class="building-gridline"></i></div>
-                <div class="building-core"></div>
-              </div>
-              <span class="future-3d-tag">STRUCTURE / 3D</span>
-            </div>
-            <div class="future-core-caption" aria-hidden="true">MK<span>IDEAS / IN MOTION</span></div>
-            <div class="future-scan-line" aria-hidden="true"></div>
+        <div class="future-scene universe-scene" aria-label="Interactive three-dimensional digital environment">
+          <canvas class="universe-canvas" aria-hidden="true"></canvas>
+          <div class="universe-vignette" aria-hidden="true"></div>
+          <div class="universe-hud universe-hud-top"><span><i></i> LIVE ENVIRONMENT</span><span>MK / WORLD 001</span></div>
+          <div class="universe-object-label"><span>01 — THE CORE</span><strong>IDEAS IN MOTION</strong></div>
+          <div class="universe-coordinate">24°51' N&nbsp;&nbsp; 67°00' E <span>·</span> DIGITAL SPACE</div>
+          <div class="universe-portals" aria-label="Explore the portfolio">
+            <a href="#work"><span>01</span><b>SELECTED WORK</b><i>↗</i></a>
+            <a href="learning/python-library.html"><span>02</span><b>PYTHON LAB</b><i>↗</i></a>
+            <a href="contact.html"><span>03</span><b>CONNECT</b><i>↗</i></a>
           </div>
-          <div class="future-scene-label future-label-top">01 / ENGINEERING<strong>DESIGN · STRUCTURE</strong></div>
-          <div class="future-scene-label future-label-bottom">02 / COMPUTATION<strong>LOGIC · SYSTEMS</strong></div>
-          <span class="future-scene-coordinate">FIG. 001 — CONNECTED SYSTEMS</span>
+          <div class="universe-scroll-cue"><span></span> SCROLL TO ENTER</div>
         </div>
       </div>
       <div class="hero-bottomline"><span>SCROLL TO EXPLORE <span class="scroll-arrow">↓</span></span><span class="hero-index">01 <i></i> 06</span></div>
@@ -203,5 +150,6 @@
   <button id="backToTop" title="Back to Top" aria-label="Scroll back to top">↑</button>
   <script src="script.js"></script>\n  <script src="future-home.js"></script>
   <script src="immersive.js" defer></script>
+  <script src="universe-scene.js" defer></script>
 </body>
 </html>
