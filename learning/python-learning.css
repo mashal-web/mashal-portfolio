@@ -54,3 +54,17 @@
 @media(max-width:850px) { .pl-hero { grid-template-columns:1fr; } .pl-mark { display:none; } .pl-roadmap-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .pl-resources { grid-template-columns:1fr; gap:1.5rem; } }
 @media(max-width:600px) { .pl-hero { width:94%; padding:2rem 1.25rem; min-height:0; } .pl-roadmap-grid,.pl-grid { grid-template-columns:1fr; } .pl-container { width:92%; } .pl-card,.pl-roadmap-grid article { padding:1.15rem; } .pl-filters button { font-size:.78rem; } }
 @media(prefers-reduced-motion:reduce) { .python-library-page * { scroll-behavior:auto!important; transition:none!important; animation:none!important; } }
+/* Light editorial skin shared with the main portfolio */
+.python-library-page{color-scheme:light;--text:#20231f;--text-muted:#74766f;--primary:#496a78;--primary-hover:#344f5a;--bg:#f5f2eb;--bg-glass:#fbf9f4;--surface:#fff;--surface-light:#ebe6dc;--pl-border:#d8d4ca;background:#f5f2eb!important;color:#20231f!important}
+.python-library-page .navbar{background:rgba(245,242,235,.96)!important;border:0;border-bottom:1px solid #d8d4ca;border-radius:0;box-shadow:none;backdrop-filter:blur(12px)}
+.python-library-page .nav-links a,.python-library-page .logo a{color:#20231f!important}
+.python-library-page .nav-links a.active,.python-library-page .nav-links a:hover{color:#c85e3d!important}
+.python-library-page .pl-hero,.python-library-page .pl-roadmap-grid article,.python-library-page .pl-card,.python-library-page .pl-controls{background:#fbf9f4!important;border-color:#d8d4ca!important;color:#20231f}
+.python-library-page .pl-hero{background:#e5e9e3!important}
+.python-library-page .pl-mark{border-color:rgba(73,106,120,.35);box-shadow:inset 0 0 0 14px rgba(73,106,120,.035),inset 0 0 0 15px rgba(73,106,120,.22)}
+.python-library-page .pl-controls input{background:#fff!important;color:#20231f!important;border-color:#d8d4ca}
+.python-library-page .pl-filters button{color:#20231f;border-color:#d8d4ca}
+.python-library-page .pl-filters button:hover,.python-library-page .pl-filters button.active{color:#fff;background:#496a78;border-color:#496a78}
+.python-library-page .pl-detail pre{color:#e2e8f0;background:#202824;border-color:rgba(32,35,31,.2)}
+.python-library-page .pl-empty{border-color:#d8d4ca}
+.python-library-page .pl-footer-note{border-color:#d8d4ca}
