@@ -2,7 +2,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
 const AxeBuilder = require(process.env.AXE_MODULE || "@axe-core/playwright").default;
 
 const base = "http://127.0.0.1:8000";
-const pages = ["index.html", "about.html", "projects.html", "journal.html", "contact.html"];
+const pages = ["index.html", "about.html", "projects.html", "journal.html", "contact.html", "learning/python-library.html"];
 const viewports = [320, 360, 375, 390, 430, 768, 1024, 1280, 1440, 1920];
 const failures = [];
 const record = (page, width, issue) => failures.push({ page, width, issue });
@@ -62,6 +62,19 @@ const record = (page, width, issue) => failures.push({ page, width, issue });
           for (const violation of accessibility.violations) {
             record(path, width, "Accessibility " + violation.id + ": " + violation.nodes.map(n => n.target.join(" ")).join(", "));
           }
+        }
+
+        if (path === "learning/python-library.html") {
+          const cards = page.locator("#plGrid .pl-card");
+          const initialCount = await cards.count();
+          if (initialCount < 20) record(path, width, "Python Library lesson collection appears incomplete");
+          await page.locator("#plSearch").fill("variables");
+          if (await page.locator("#plGrid .pl-card:visible").count() !== 1) record(path, width, "Python Library search did not filter to the variables lesson");
+          await page.locator("#plSearch").fill("");
+          await page.locator('.pl-filters button[data-filter="ai"]').click();
+          if (!(await page.locator('#plGrid .pl-card:visible').count())) record(path, width, "Python Library AI category filter returned no lessons");
+          await page.locator('.pl-filters button[data-filter="all"]').click();
+          if (await page.locator("#plGrid .pl-card:visible").count() !== initialCount) record(path, width, "Python Library all filter did not restore the lesson collection");
         }
 
         if (path === "contact.html") {
