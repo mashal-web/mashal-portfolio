@@ -92,7 +92,7 @@
     const count=mobile?260:620, pos=new Float32Array(count*3);
     for(let i=0;i<count;i++){pos[i*3]=(Math.random()-.5)*34;pos[i*3+1]=(Math.random()-.5)*18;pos[i*3+2]=-Math.random()*35+4;}
     const starsGeo=new THREE.BufferGeometry();starsGeo.setAttribute("position",new THREE.BufferAttribute(pos,3));
-    const stars=new THREE.Points(starsGeo,new THREE.PointsMaterial({color:0x9bdfff,size:mobile?.026:.019,transparent:true,opacity:.78}));
+    const stars=new THREE.Points(starsGeo,new THREE.PointsMaterial({color:0x9bdfff,size:mobile ? 0.026 : 0.019,transparent:true,opacity:.78}));
     world.add(stars);
 
     const resize=()=>{
